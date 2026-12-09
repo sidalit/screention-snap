@@ -37,6 +37,7 @@ apps:
     plugs:
       - home
       - network
+      - network-status
       - unity7
 
 parts:
